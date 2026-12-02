@@ -15,9 +15,7 @@ cask "rex-orb" do
   # The download is ad-hoc signed, not notarized: clear the quarantine flag that
   # would otherwise let Gatekeeper offer to move the app to the Trash.
   postflight_steps do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/RexOrb.app"],
-                   sudo: false
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "/Applications/RexOrb.app"]
   end
 
   uninstall quit: "com.alecharmon.rex-orb"
