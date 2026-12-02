@@ -1,8 +1,8 @@
 cask "rex-orb" do
-  version "0.1.1"
-  sha256 "a4b15c6637df807d9d2ec7751bdb8b83cd27d153a21f460f52d97a4230cfab87"
+  version "0.2.1"
+  sha256 "fa186d16dee924e07d03e1cbd4f7d8d352e185545130411ecdf6f903cdcd6624"
 
-  url "https://github.com/alecharmon/rex-orb/releases/download/v#{version}/rex-orb-#{version}.zip"
+  url "https://github.com/alecharmon/rex-orb/releases/download/v#{version}/rex-orb-#{version}-universal.zip"
   name "RexOrb"
   desc "Floating session orb overlay for Rex"
   homepage "https://github.com/alecharmon/rex-orb"
