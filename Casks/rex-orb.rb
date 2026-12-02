@@ -7,20 +7,20 @@ cask "rex-orb" do
   desc "Floating session orb overlay for Rex"
   homepage "https://github.com/alecharmon/rex-orb"
 
-  depends_on macos: :sonoma
   depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "RexOrb.app"
 
-  uninstall quit: "com.alecharmon.rex-orb"
-
   # The download is ad-hoc signed, not notarized: clear the quarantine flag that
-  # would otherwise make Gatekeeper offer to move the app to the Trash.
-  postflight do
+  # would otherwise let Gatekeeper offer to move the app to the Trash.
+  postflight_steps do
     system_command "/usr/bin/xattr",
                    args: ["-dr", "com.apple.quarantine", "#{appdir}/RexOrb.app"],
                    sudo: false
   end
+
+  uninstall quit: "com.alecharmon.rex-orb"
 
   caveats <<~EOS
     rex-orb is ad-hoc signed rather than notarized. If macOS says the app
