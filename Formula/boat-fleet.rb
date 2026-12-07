@@ -1,8 +1,8 @@
 class BoatFleet < Formula
   desc "Pixel-art TUI for your Boat sandbox VMs"
   homepage "https://github.com/alecharmon/boat-fleet"
-  url "https://github.com/alecharmon/boat-fleet/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "9f5a42859c6d2e12c24dc15ab375e07caa7afa947e2f71b87b56735d1cd3f214"
+  url "https://github.com/alecharmon/boat-fleet/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "e59b263175da1fa28edd8550f9f725eaa07d8d11924bdd5cb86eae2a32cce02a"
   license "MIT"
 
   depends_on "node"
